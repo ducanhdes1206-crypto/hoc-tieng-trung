@@ -1,0 +1,3163 @@
+{
+ "level": "HSK 1",
+ "syllabus": "HSK 3.0",
+ "holiday": {
+  "start": "2027-02-04",
+  "end": "2027-02-14",
+  "name": "Nghỉ Tết"
+ },
+ "makeupDates": [
+  "2027-04-14",
+  "2027-04-16"
+ ],
+ "extraWords": [
+  {
+   "zh": "越南",
+   "pinyin": "Yuènán",
+   "vi": "Việt Nam"
+  },
+  {
+   "zh": "没",
+   "pinyin": "méi",
+   "vi": "không, chưa"
+  }
+ ],
+ "lessons": [
+  {
+   "id": 1,
+   "date": "2026-12-28",
+   "type": "lesson",
+   "title": "Bốn thanh điệu và âm môi",
+   "grammar": "4 thanh; a, o, e, i, u, ü; b, p, m, f, d, t, n, l",
+   "explain": "Thanh 1 cao và ngang, thanh 2 đi lên, thanh 3 thấp, thanh 4 rơi mạnh. p và t phải bật hơi.",
+   "words": [
+    {
+     "zh": "爸爸",
+     "pinyin": "bàba",
+     "vi": "bố"
+    },
+    {
+     "zh": "妈妈",
+     "pinyin": "māma",
+     "vi": "mẹ"
+    },
+    {
+     "zh": "大",
+     "pinyin": "dà",
+     "vi": "to, lớn"
+    },
+    {
+     "zh": "他",
+     "pinyin": "tā",
+     "vi": "anh ấy"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ",
+     "vi": "bạn"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "爸爸妈妈",
+     "tokens": [
+      "爸爸",
+      "妈妈"
+     ],
+     "pinyin": "Bàba māma",
+     "vi": "bố mẹ"
+    },
+    {
+     "zh": "你妈妈",
+     "tokens": [
+      "你",
+      "妈妈"
+     ],
+     "pinyin": "Nǐ māma",
+     "vi": "mẹ bạn"
+    },
+    {
+     "zh": "他爸爸",
+     "tokens": [
+      "他",
+      "爸爸"
+     ],
+     "pinyin": "Tā bàba",
+     "vi": "bố anh ấy"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "date": "2026-12-30",
+   "type": "lesson",
+   "title": "Chào hỏi",
+   "grammar": "g, k, h; ai, ei, ao, ou; thanh nhẹ",
+   "explain": "Thanh nhẹ đọc ngắn và nhẹ, như tiếng thứ hai trong 哥哥. Hai thanh 3 đi liền: tiếng đầu đọc thành thanh 2, nên 你好 đọc là ní hǎo.",
+   "words": [
+    {
+     "zh": "好",
+     "pinyin": "hǎo",
+     "vi": "tốt, khỏe"
+    },
+    {
+     "zh": "你好",
+     "pinyin": "nǐ hǎo",
+     "vi": "xin chào"
+    },
+    {
+     "zh": "们",
+     "pinyin": "men",
+     "vi": "hậu tố chỉ số nhiều cho người"
+    },
+    {
+     "zh": "你们",
+     "pinyin": "nǐmen",
+     "vi": "các bạn"
+    },
+    {
+     "zh": "他们",
+     "pinyin": "tāmen",
+     "vi": "họ"
+    },
+    {
+     "zh": "哥哥",
+     "pinyin": "gēge",
+     "vi": "anh trai"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你好！",
+     "tokens": [
+      "你好"
+     ],
+     "pinyin": "Nǐ hǎo!",
+     "vi": "Xin chào!"
+    },
+    {
+     "zh": "你们好！",
+     "tokens": [
+      "你们",
+      "好"
+     ],
+     "pinyin": "Nǐmen hǎo!",
+     "vi": "Chào các bạn!"
+    },
+    {
+     "zh": "哥哥好！",
+     "tokens": [
+      "哥哥",
+      "好"
+     ],
+     "pinyin": "Gēge hǎo!",
+     "vi": "Em chào anh!"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "date": "2027-01-01",
+   "type": "lesson",
+   "title": "Cảm ơn",
+   "grammar": "j, q, x; ia, ie, iu; ü sau j, q, x",
+   "explain": "Sau j, q, x, chữ u đọc là ü. q và x: đầu lưỡi đặt sau răng dưới.",
+   "words": [
+    {
+     "zh": "她",
+     "pinyin": "tā",
+     "vi": "cô ấy"
+    },
+    {
+     "zh": "她们",
+     "pinyin": "tāmen",
+     "vi": "họ (nữ)"
+    },
+    {
+     "zh": "姐姐",
+     "pinyin": "jiějie",
+     "vi": "chị gái"
+    },
+    {
+     "zh": "七",
+     "pinyin": "qī",
+     "vi": "bảy"
+    },
+    {
+     "zh": "九",
+     "pinyin": "jiǔ",
+     "vi": "chín (số)"
+    },
+    {
+     "zh": "谢谢",
+     "pinyin": "xièxie",
+     "vi": "cảm ơn"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "谢谢！",
+     "tokens": [
+      "谢谢"
+     ],
+     "pinyin": "Xièxie!",
+     "vi": "Cảm ơn!"
+    },
+    {
+     "zh": "谢谢姐姐！",
+     "tokens": [
+      "谢谢",
+      "姐姐"
+     ],
+     "pinyin": "Xièxie jiějie!",
+     "vi": "Cảm ơn chị!"
+    },
+    {
+     "zh": "姐姐好！",
+     "tokens": [
+      "姐姐",
+      "好"
+     ],
+     "pinyin": "Jiějie hǎo!",
+     "vi": "Em chào chị!"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "date": "2027-01-04",
+   "type": "lesson",
+   "title": "Tạm biệt",
+   "grammar": "z, c, s và zh, ch, sh, r",
+   "explain": "zh, ch, sh, r cong lưỡi; z, c, s để lưỡi thẳng. c và ch phải bật hơi.",
+   "words": [
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī",
+     "vi": "giáo viên"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì",
+     "vi": "là"
+    },
+    {
+     "zh": "再见",
+     "pinyin": "zàijiàn",
+     "vi": "tạm biệt"
+    },
+    {
+     "zh": "四",
+     "pinyin": "sì",
+     "vi": "bốn"
+    },
+    {
+     "zh": "十",
+     "pinyin": "shí",
+     "vi": "mười"
+    },
+    {
+     "zh": "不客气",
+     "pinyin": "bú kèqi",
+     "vi": "không có gì"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "老师好！",
+     "tokens": [
+      "老师",
+      "好"
+     ],
+     "pinyin": "Lǎoshī hǎo!",
+     "vi": "Em chào thầy/cô!"
+    },
+    {
+     "zh": "老师，再见！",
+     "tokens": [
+      "老师",
+      "再见"
+     ],
+     "pinyin": "Lǎoshī, zàijiàn!",
+     "vi": "Tạm biệt thầy/cô!"
+    },
+    {
+     "zh": "他是老师。",
+     "tokens": [
+      "他",
+      "是",
+      "老师"
+     ],
+     "pinyin": "Tā shì lǎoshī.",
+     "vi": "Anh ấy là giáo viên."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "date": "2027-01-06",
+   "type": "lesson",
+   "title": "Xin lỗi",
+   "grammar": "an/ang, en/eng, in/ing; biến điệu của 不 và 一",
+   "explain": "不 đọc thành bú khi đứng trước thanh 4. 一 đọc yí trước thanh 4, đọc yì trước thanh 1, 2, 3.",
+   "words": [
+    {
+     "zh": "我",
+     "pinyin": "wǒ",
+     "vi": "tôi"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen",
+     "vi": "chúng tôi, chúng ta"
+    },
+    {
+     "zh": "您",
+     "pinyin": "nín",
+     "vi": "ngài, ông, bà (lịch sự)"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yī",
+     "vi": "một"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bù",
+     "vi": "không"
+    },
+    {
+     "zh": "对不起",
+     "pinyin": "duìbuqǐ",
+     "vi": "xin lỗi"
+    },
+    {
+     "zh": "没关系",
+     "pinyin": "méi guānxi",
+     "vi": "không sao đâu"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "您好！",
+     "tokens": [
+      "您",
+      "好"
+     ],
+     "pinyin": "Nín hǎo!",
+     "vi": "Kính chào ngài!"
+    },
+    {
+     "zh": "对不起！没关系。",
+     "tokens": [
+      "对不起",
+      "没关系"
+     ],
+     "pinyin": "Duìbuqǐ! Méi guānxi.",
+     "vi": "Xin lỗi! Không sao đâu."
+    },
+    {
+     "zh": "我不是老师。",
+     "tokens": [
+      "我",
+      "不",
+      "是",
+      "老师"
+     ],
+     "pinyin": "Wǒ bú shì lǎoshī.",
+     "vi": "Tôi không phải giáo viên."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "date": "2027-01-11",
+   "type": "lesson",
+   "title": "Số đếm",
+   "grammar": "Số 0–999; 二 và 两",
+   "explain": "Đọc số và số thứ tự dùng 二. Đếm đồ vật, tức là trước lượng từ, dùng 两. Thêm 第 để nói thứ tự.",
+   "words": [
+    {
+     "zh": "零",
+     "pinyin": "líng",
+     "vi": "số không"
+    },
+    {
+     "zh": "二",
+     "pinyin": "èr",
+     "vi": "hai"
+    },
+    {
+     "zh": "三",
+     "pinyin": "sān",
+     "vi": "ba"
+    },
+    {
+     "zh": "五",
+     "pinyin": "wǔ",
+     "vi": "năm (số)"
+    },
+    {
+     "zh": "六",
+     "pinyin": "liù",
+     "vi": "sáu"
+    },
+    {
+     "zh": "八",
+     "pinyin": "bā",
+     "vi": "tám"
+    },
+    {
+     "zh": "两",
+     "pinyin": "liǎng",
+     "vi": "hai (trước lượng từ)"
+    },
+    {
+     "zh": "百",
+     "pinyin": "bǎi",
+     "vi": "trăm"
+    },
+    {
+     "zh": "千",
+     "pinyin": "qiān",
+     "vi": "nghìn"
+    },
+    {
+     "zh": "第",
+     "pinyin": "dì",
+     "vi": "thứ (số thứ tự)"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "二十二",
+     "tokens": [
+      "二",
+      "十",
+      "二"
+     ],
+     "pinyin": "Èr shí èr",
+     "vi": "hai mươi hai"
+    },
+    {
+     "zh": "两百五十",
+     "tokens": [
+      "两",
+      "百",
+      "五",
+      "十"
+     ],
+     "pinyin": "Liǎng bǎi wǔ shí",
+     "vi": "hai trăm năm mươi"
+    },
+    {
+     "zh": "第一",
+     "tokens": [
+      "第",
+      "一"
+     ],
+     "pinyin": "Dì yī",
+     "vi": "thứ nhất"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "date": "2027-01-13",
+   "type": "lesson",
+   "title": "Bạn là người nước nào",
+   "grammar": "Câu 是; hỏi với 吗; phủ định 不",
+   "explain": "A 是 B nghĩa là A là B. Thêm 吗 vào cuối câu để hỏi. Phủ định là 不是.",
+   "words": [
+    {
+     "zh": "人",
+     "pinyin": "rén",
+     "vi": "người"
+    },
+    {
+     "zh": "国",
+     "pinyin": "guó",
+     "vi": "nước, quốc gia"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "Zhōngguó",
+     "vi": "Trung Quốc"
+    },
+    {
+     "zh": "中文",
+     "pinyin": "Zhōngwén",
+     "vi": "tiếng Trung"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "Hànyǔ",
+     "vi": "tiếng Hán"
+    },
+    {
+     "zh": "汉字",
+     "pinyin": "Hànzì",
+     "vi": "chữ Hán"
+    },
+    {
+     "zh": "字",
+     "pinyin": "zì",
+     "vi": "chữ"
+    },
+    {
+     "zh": "学生",
+     "pinyin": "xuésheng",
+     "vi": "học sinh"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma",
+     "vi": "trợ từ để hỏi"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你是中国人吗？",
+     "tokens": [
+      "你",
+      "是",
+      "中国",
+      "人",
+      "吗"
+     ],
+     "pinyin": "Nǐ shì Zhōngguó rén ma?",
+     "vi": "Bạn là người Trung Quốc à?"
+    },
+    {
+     "zh": "我不是中国人，我是越南人。",
+     "tokens": [
+      "我",
+      "不",
+      "是",
+      "中国",
+      "人",
+      "我",
+      "是",
+      "越南",
+      "人"
+     ],
+     "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Yuènán rén.",
+     "vi": "Tôi không phải người Trung Quốc, tôi là người Việt Nam."
+    },
+    {
+     "zh": "他们是学生。",
+     "tokens": [
+      "他们",
+      "是",
+      "学生"
+     ],
+     "pinyin": "Tāmen shì xuésheng.",
+     "vi": "Họ là học sinh."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "date": "2027-01-15",
+   "type": "lesson",
+   "title": "Bạn tên là gì",
+   "grammar": "Hỏi với 什么; hỏi lại với 呢",
+   "explain": "Từ để hỏi đứng đúng vị trí của câu trả lời, không đảo lên đầu câu. 你呢？ nghĩa là \"còn bạn thì sao?\".",
+   "words": [
+    {
+     "zh": "叫",
+     "pinyin": "jiào",
+     "vi": "tên là, gọi"
+    },
+    {
+     "zh": "名字",
+     "pinyin": "míngzi",
+     "vi": "tên"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme",
+     "vi": "gì, cái gì"
+    },
+    {
+     "zh": "请问",
+     "pinyin": "qǐngwèn",
+     "vi": "xin hỏi"
+    },
+    {
+     "zh": "先生",
+     "pinyin": "xiānsheng",
+     "vi": "ông, anh"
+    },
+    {
+     "zh": "女士",
+     "pinyin": "nǚshì",
+     "vi": "bà, chị"
+    },
+    {
+     "zh": "认识",
+     "pinyin": "rènshi",
+     "vi": "quen biết"
+    },
+    {
+     "zh": "高兴",
+     "pinyin": "gāoxìng",
+     "vi": "vui"
+    },
+    {
+     "zh": "呢",
+     "pinyin": "ne",
+     "vi": "trợ từ hỏi lại"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你叫什么名字？",
+     "tokens": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+     ],
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "vi": "Bạn tên là gì?"
+    },
+    {
+     "zh": "请问，您是老师吗？",
+     "tokens": [
+      "请问",
+      "您",
+      "是",
+      "老师",
+      "吗"
+     ],
+     "pinyin": "Qǐngwèn, nín shì lǎoshī ma?",
+     "vi": "Xin hỏi, ngài là giáo viên phải không?"
+    },
+    {
+     "zh": "我是学生，你呢？",
+     "tokens": [
+      "我",
+      "是",
+      "学生",
+      "你",
+      "呢"
+     ],
+     "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+     "vi": "Tôi là học sinh, còn bạn?"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "date": "2027-01-18",
+   "type": "lesson",
+   "title": "Đây là ai",
+   "grammar": "的 chỉ sở hữu; 谁; 这 và 那",
+   "explain": "Người sở hữu đứng trước 的: 我的老师 là giáo viên của tôi. Với người thân có thể bỏ 的.",
+   "words": [
+    {
+     "zh": "谁",
+     "pinyin": "shéi",
+     "vi": "ai"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de",
+     "vi": "của"
+    },
+    {
+     "zh": "这",
+     "pinyin": "zhè",
+     "vi": "đây, này"
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà",
+     "vi": "kia, đó"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhège",
+     "vi": "cái này"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nàge",
+     "vi": "cái kia"
+    },
+    {
+     "zh": "朋友",
+     "pinyin": "péngyou",
+     "vi": "bạn bè"
+    },
+    {
+     "zh": "男",
+     "pinyin": "nán",
+     "vi": "nam"
+    },
+    {
+     "zh": "女",
+     "pinyin": "nǚ",
+     "vi": "nữ"
+    },
+    {
+     "zh": "男朋友",
+     "pinyin": "nánpéngyou",
+     "vi": "bạn trai"
+    },
+    {
+     "zh": "女朋友",
+     "pinyin": "nǚpéngyou",
+     "vi": "bạn gái"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "那个人是谁？",
+     "tokens": [
+      "那个",
+      "人",
+      "是",
+      "谁"
+     ],
+     "pinyin": "Nàge rén shì shéi?",
+     "vi": "Người kia là ai?"
+    },
+    {
+     "zh": "这是我朋友。",
+     "tokens": [
+      "这",
+      "是",
+      "我",
+      "朋友"
+     ],
+     "pinyin": "Zhè shì wǒ péngyou.",
+     "vi": "Đây là bạn tôi."
+    },
+    {
+     "zh": "她是我的汉语老师。",
+     "tokens": [
+      "她",
+      "是",
+      "我",
+      "的",
+      "汉语",
+      "老师"
+     ],
+     "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī.",
+     "vi": "Cô ấy là giáo viên tiếng Hán của tôi."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "date": "2027-01-20",
+   "type": "lesson",
+   "title": "Gia đình",
+   "grammar": "有 và 没有; lượng từ 个 và 口",
+   "explain": "Phủ định của 有 là 没有, không dùng 不有. 口 đếm người trong gia đình, 个 đếm người nói chung.",
+   "words": [
+    {
+     "zh": "有",
+     "pinyin": "yǒu",
+     "vi": "có"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu",
+     "vi": "không có"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā",
+     "vi": "nhà, gia đình"
+    },
+    {
+     "zh": "家人",
+     "pinyin": "jiārén",
+     "vi": "người nhà"
+    },
+    {
+     "zh": "弟弟",
+     "pinyin": "dìdi",
+     "vi": "em trai"
+    },
+    {
+     "zh": "妹妹",
+     "pinyin": "mèimei",
+     "vi": "em gái"
+    },
+    {
+     "zh": "儿子",
+     "pinyin": "érzi",
+     "vi": "con trai"
+    },
+    {
+     "zh": "女儿",
+     "pinyin": "nǚ'ér",
+     "vi": "con gái"
+    },
+    {
+     "zh": "孩子",
+     "pinyin": "háizi",
+     "vi": "trẻ con, con"
+    },
+    {
+     "zh": "口",
+     "pinyin": "kǒu",
+     "vi": "lượng từ cho người trong nhà"
+    },
+    {
+     "zh": "个",
+     "pinyin": "gè",
+     "vi": "cái, người (lượng từ)"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我家有四口人。",
+     "tokens": [
+      "我",
+      "家",
+      "有",
+      "四",
+      "口",
+      "人"
+     ],
+     "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+     "vi": "Nhà tôi có bốn người."
+    },
+    {
+     "zh": "我没有妹妹。",
+     "tokens": [
+      "我",
+      "没有",
+      "妹妹"
+     ],
+     "pinyin": "Wǒ méiyǒu mèimei.",
+     "vi": "Tôi không có em gái."
+    },
+    {
+     "zh": "他有两个孩子。",
+     "tokens": [
+      "他",
+      "有",
+      "两",
+      "个",
+      "孩子"
+     ],
+     "pinyin": "Tā yǒu liǎng gè háizi.",
+     "vi": "Anh ấy có hai đứa con."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "date": "2027-01-25",
+   "type": "lesson",
+   "title": "Tuổi",
+   "grammar": "几 và 多少; nói tuổi",
+   "explain": "几 thường hỏi số nhỏ, dưới khoảng 10, và cần lượng từ. 多少 hỏi số bất kỳ. Nói tuổi không cần 是.",
+   "words": [
+    {
+     "zh": "几",
+     "pinyin": "jǐ",
+     "vi": "mấy"
+    },
+    {
+     "zh": "多少",
+     "pinyin": "duōshao",
+     "vi": "bao nhiêu"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō",
+     "vi": "nhiều"
+    },
+    {
+     "zh": "岁",
+     "pinyin": "suì",
+     "vi": "tuổi"
+    },
+    {
+     "zh": "小",
+     "pinyin": "xiǎo",
+     "vi": "nhỏ"
+    },
+    {
+     "zh": "小朋友",
+     "pinyin": "xiǎopéngyǒu",
+     "vi": "bạn nhỏ"
+    },
+    {
+     "zh": "猫",
+     "pinyin": "māo",
+     "vi": "mèo"
+    },
+    {
+     "zh": "狗",
+     "pinyin": "gǒu",
+     "vi": "chó"
+    },
+    {
+     "zh": "和",
+     "pinyin": "hé",
+     "vi": "và"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你弟弟几岁？",
+     "tokens": [
+      "你",
+      "弟弟",
+      "几",
+      "岁"
+     ],
+     "pinyin": "Nǐ dìdi jǐ suì?",
+     "vi": "Em trai bạn mấy tuổi?"
+    },
+    {
+     "zh": "你家有几口人？",
+     "tokens": [
+      "你",
+      "家",
+      "有",
+      "几",
+      "口",
+      "人"
+     ],
+     "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà bạn có mấy người?"
+    },
+    {
+     "zh": "我有一个哥哥和一个妹妹。",
+     "tokens": [
+      "我",
+      "有",
+      "一",
+      "个",
+      "哥哥",
+      "和",
+      "一",
+      "个",
+      "妹妹"
+     ],
+     "pinyin": "Wǒ yǒu yí gè gēge hé yí gè mèimei.",
+     "vi": "Tôi có một anh trai và một em gái."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "date": "2027-01-27",
+   "type": "lesson",
+   "title": "Trường học",
+   "grammar": "都 và 也 đứng trước động từ",
+   "explain": "也 (cũng) và 都 (đều) luôn đứng sau chủ ngữ, trước động từ. Khi đi cùng nhau thì 也 đứng trước 都.",
+   "words": [
+    {
+     "zh": "学校",
+     "pinyin": "xuéxiào",
+     "vi": "trường học"
+    },
+    {
+     "zh": "大学",
+     "pinyin": "dàxué",
+     "vi": "đại học"
+    },
+    {
+     "zh": "大学生",
+     "pinyin": "dàxuéshēng",
+     "vi": "sinh viên"
+    },
+    {
+     "zh": "中学",
+     "pinyin": "zhōngxué",
+     "vi": "trường trung học"
+    },
+    {
+     "zh": "中学生",
+     "pinyin": "zhōngxuéshēng",
+     "vi": "học sinh trung học"
+    },
+    {
+     "zh": "小学",
+     "pinyin": "xiǎoxué",
+     "vi": "trường tiểu học"
+    },
+    {
+     "zh": "小学生",
+     "pinyin": "xiǎoxuéshēng",
+     "vi": "học sinh tiểu học"
+    },
+    {
+     "zh": "同学",
+     "pinyin": "tóngxué",
+     "vi": "bạn học"
+    },
+    {
+     "zh": "上学",
+     "pinyin": "shàngxué",
+     "vi": "đi học"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu",
+     "vi": "đều"
+    },
+    {
+     "zh": "也",
+     "pinyin": "yě",
+     "vi": "cũng"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我们都是大学生。",
+     "tokens": [
+      "我们",
+      "都",
+      "是",
+      "大学生"
+     ],
+     "pinyin": "Wǒmen dōu shì dàxuéshēng.",
+     "vi": "Chúng tôi đều là sinh viên."
+    },
+    {
+     "zh": "他也是我同学。",
+     "tokens": [
+      "他",
+      "也",
+      "是",
+      "我",
+      "同学"
+     ],
+     "pinyin": "Tā yě shì wǒ tóngxué.",
+     "vi": "Anh ấy cũng là bạn học của tôi."
+    },
+    {
+     "zh": "我弟弟是小学生。",
+     "tokens": [
+      "我",
+      "弟弟",
+      "是",
+      "小学生"
+     ],
+     "pinyin": "Wǒ dìdi shì xiǎoxuéshēng.",
+     "vi": "Em trai tôi là học sinh tiểu học."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "date": "2027-01-29",
+   "type": "lesson",
+   "title": "Đồ vật",
+   "grammar": "Số + lượng từ + danh từ; 这些 và 那些",
+   "explain": "Giữa số và danh từ phải có lượng từ: 两本书. 这些, 那些 chỉ số nhiều.",
+   "words": [
+    {
+     "zh": "本",
+     "pinyin": "běn",
+     "vi": "quyển (lượng từ)"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū",
+     "vi": "sách"
+    },
+    {
+     "zh": "桌子",
+     "pinyin": "zhuōzi",
+     "vi": "bàn"
+    },
+    {
+     "zh": "椅子",
+     "pinyin": "yǐzi",
+     "vi": "ghế"
+    },
+    {
+     "zh": "杯子",
+     "pinyin": "bēizi",
+     "vi": "cốc"
+    },
+    {
+     "zh": "电脑",
+     "pinyin": "diànnǎo",
+     "vi": "máy tính"
+    },
+    {
+     "zh": "手机",
+     "pinyin": "shǒujī",
+     "vi": "điện thoại di động"
+    },
+    {
+     "zh": "只",
+     "pinyin": "zhī",
+     "vi": "con (lượng từ)"
+    },
+    {
+     "zh": "些",
+     "pinyin": "xiē",
+     "vi": "một vài"
+    },
+    {
+     "zh": "这些",
+     "pinyin": "zhèxiē",
+     "vi": "những cái này"
+    },
+    {
+     "zh": "那些",
+     "pinyin": "nàxiē",
+     "vi": "những cái kia"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我有两本书。",
+     "tokens": [
+      "我",
+      "有",
+      "两",
+      "本",
+      "书"
+     ],
+     "pinyin": "Wǒ yǒu liǎng běn shū.",
+     "vi": "Tôi có hai quyển sách."
+    },
+    {
+     "zh": "这些书都是我的。",
+     "tokens": [
+      "这些",
+      "书",
+      "都",
+      "是",
+      "我",
+      "的"
+     ],
+     "pinyin": "Zhèxiē shū dōu shì wǒ de.",
+     "vi": "Những quyển sách này đều là của tôi."
+    },
+    {
+     "zh": "他家有一只猫。",
+     "tokens": [
+      "他",
+      "家",
+      "有",
+      "一",
+      "只",
+      "猫"
+     ],
+     "pinyin": "Tā jiā yǒu yì zhī māo.",
+     "vi": "Nhà anh ấy có một con mèo."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "date": "2027-02-01",
+   "type": "lesson",
+   "title": "Vị trí",
+   "grammar": "在 + nơi chốn; danh từ + 上, 下, 里",
+   "explain": "Từ chỉ vị trí đứng sau danh từ, ngược tiếng Việt: 桌子上 là trên bàn.",
+   "words": [
+    {
+     "zh": "在",
+     "pinyin": "zài",
+     "vi": "ở, tại"
+    },
+    {
+     "zh": "上",
+     "pinyin": "shàng",
+     "vi": "trên, lên"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià",
+     "vi": "dưới, xuống"
+    },
+    {
+     "zh": "里",
+     "pinyin": "lǐ",
+     "vi": "trong"
+    },
+    {
+     "zh": "外",
+     "pinyin": "wài",
+     "vi": "ngoài"
+    },
+    {
+     "zh": "前",
+     "pinyin": "qián",
+     "vi": "trước"
+    },
+    {
+     "zh": "后",
+     "pinyin": "hòu",
+     "vi": "sau"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān",
+     "vi": "bên, phía"
+    },
+    {
+     "zh": "外边",
+     "pinyin": "wàibian",
+     "vi": "bên ngoài"
+    },
+    {
+     "zh": "房间",
+     "pinyin": "fángjiān",
+     "vi": "căn phòng"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "手机在桌子上。",
+     "tokens": [
+      "手机",
+      "在",
+      "桌子",
+      "上"
+     ],
+     "pinyin": "Shǒujī zài zhuōzi shang.",
+     "vi": "Điện thoại ở trên bàn."
+    },
+    {
+     "zh": "房间里有一个人。",
+     "tokens": [
+      "房间",
+      "里",
+      "有",
+      "一",
+      "个",
+      "人"
+     ],
+     "pinyin": "Fángjiān li yǒu yí gè rén.",
+     "vi": "Trong phòng có một người."
+    },
+    {
+     "zh": "猫在椅子下。",
+     "tokens": [
+      "猫",
+      "在",
+      "椅子",
+      "下"
+     ],
+     "pinyin": "Māo zài yǐzi xià.",
+     "vi": "Con mèo ở dưới ghế."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "date": "2027-02-03",
+   "type": "lesson",
+   "title": "Ở đâu",
+   "grammar": "Hỏi nơi chốn với 哪儿",
+   "explain": "哪儿 và 哪里 đều nghĩa là \"ở đâu\". 哪 cộng lượng từ nghĩa là \"cái nào\". Phân biệt 哪 (nǎ) và 那 (nà).",
+   "words": [
+    {
+     "zh": "哪",
+     "pinyin": "nǎ",
+     "vi": "nào"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr",
+     "vi": "ở đâu"
+    },
+    {
+     "zh": "哪里",
+     "pinyin": "nǎlǐ",
+     "vi": "ở đâu"
+    },
+    {
+     "zh": "哪个",
+     "pinyin": "nǎge",
+     "vi": "cái nào"
+    },
+    {
+     "zh": "哪些",
+     "pinyin": "nǎxiē",
+     "vi": "những cái nào"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr",
+     "vi": "ở đây"
+    },
+    {
+     "zh": "这里",
+     "pinyin": "zhèlǐ",
+     "vi": "ở đây"
+    },
+    {
+     "zh": "这边",
+     "pinyin": "zhèbiān",
+     "vi": "bên này"
+    },
+    {
+     "zh": "那儿",
+     "pinyin": "nàr",
+     "vi": "ở kia"
+    },
+    {
+     "zh": "那里",
+     "pinyin": "nàlǐ",
+     "vi": "ở kia"
+    },
+    {
+     "zh": "那边",
+     "pinyin": "nàbiān",
+     "vi": "bên kia"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你的书在哪儿？",
+     "tokens": [
+      "你",
+      "的",
+      "书",
+      "在",
+      "哪儿"
+     ],
+     "pinyin": "Nǐ de shū zài nǎr?",
+     "vi": "Sách của bạn ở đâu?"
+    },
+    {
+     "zh": "哪个杯子是你的？",
+     "tokens": [
+      "哪个",
+      "杯子",
+      "是",
+      "你",
+      "的"
+     ],
+     "pinyin": "Nǎge bēizi shì nǐ de?",
+     "vi": "Cái cốc nào là của bạn?"
+    },
+    {
+     "zh": "你是哪国人？",
+     "tokens": [
+      "你",
+      "是",
+      "哪",
+      "国",
+      "人"
+     ],
+     "pinyin": "Nǐ shì nǎ guó rén?",
+     "vi": "Bạn là người nước nào?"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "date": "2027-02-17",
+   "type": "lesson",
+   "title": "Ngày tháng",
+   "grammar": "Thứ tự năm, tháng, ngày, thứ",
+   "explain": "Nói từ lớn đến nhỏ: năm, tháng, ngày, thứ. 号 dùng khi nói, 日 dùng khi viết.",
+   "words": [
+    {
+     "zh": "今天",
+     "pinyin": "jīntiān",
+     "vi": "hôm nay"
+    },
+    {
+     "zh": "明天",
+     "pinyin": "míngtiān",
+     "vi": "ngày mai"
+    },
+    {
+     "zh": "昨天",
+     "pinyin": "zuótiān",
+     "vi": "hôm qua"
+    },
+    {
+     "zh": "年",
+     "pinyin": "nián",
+     "vi": "năm"
+    },
+    {
+     "zh": "月",
+     "pinyin": "yuè",
+     "vi": "tháng"
+    },
+    {
+     "zh": "日",
+     "pinyin": "rì",
+     "vi": "ngày (văn viết)"
+    },
+    {
+     "zh": "号",
+     "pinyin": "hào",
+     "vi": "ngày, số"
+    },
+    {
+     "zh": "星期",
+     "pinyin": "xīngqī",
+     "vi": "tuần, thứ"
+    },
+    {
+     "zh": "星期日",
+     "pinyin": "xīngqīrì",
+     "vi": "chủ nhật"
+    },
+    {
+     "zh": "星期天",
+     "pinyin": "xīngqītiān",
+     "vi": "chủ nhật"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "今天几月几号？",
+     "tokens": [
+      "今天",
+      "几",
+      "月",
+      "几",
+      "号"
+     ],
+     "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+     "vi": "Hôm nay là ngày mấy tháng mấy?"
+    },
+    {
+     "zh": "明天是星期三。",
+     "tokens": [
+      "明天",
+      "是",
+      "星期",
+      "三"
+     ],
+     "pinyin": "Míngtiān shì xīngqī sān.",
+     "vi": "Ngày mai là thứ Tư."
+    },
+    {
+     "zh": "昨天是九月十号。",
+     "tokens": [
+      "昨天",
+      "是",
+      "九",
+      "月",
+      "十",
+      "号"
+     ],
+     "pinyin": "Zuótiān shì jiǔ yuè shí hào.",
+     "vi": "Hôm qua là ngày 10 tháng 9."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "date": "2027-02-19",
+   "type": "lesson",
+   "title": "Mấy giờ",
+   "grammar": "Nói giờ; 点 và 小时",
+   "explain": "点 là thời điểm (8 giờ), 小时 là khoảng thời gian (8 tiếng). 半 là rưỡi.",
+   "words": [
+    {
+     "zh": "现在",
+     "pinyin": "xiànzài",
+     "vi": "bây giờ"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn",
+     "vi": "giờ (thời điểm)"
+    },
+    {
+     "zh": "分",
+     "pinyin": "fēn",
+     "vi": "phút"
+    },
+    {
+     "zh": "半",
+     "pinyin": "bàn",
+     "vi": "nửa, rưỡi"
+    },
+    {
+     "zh": "一半",
+     "pinyin": "yíbàn",
+     "vi": "một nửa"
+    },
+    {
+     "zh": "分钟",
+     "pinyin": "fēnzhōng",
+     "vi": "phút (khoảng thời gian)"
+    },
+    {
+     "zh": "小时",
+     "pinyin": "xiǎoshí",
+     "vi": "tiếng đồng hồ"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān",
+     "vi": "thời gian"
+    },
+    {
+     "zh": "时候",
+     "pinyin": "shíhou",
+     "vi": "lúc, khi"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "现在几点？",
+     "tokens": [
+      "现在",
+      "几",
+      "点"
+     ],
+     "pinyin": "Xiànzài jǐ diǎn?",
+     "vi": "Bây giờ là mấy giờ?"
+    },
+    {
+     "zh": "现在八点半。",
+     "tokens": [
+      "现在",
+      "八",
+      "点",
+      "半"
+     ],
+     "pinyin": "Xiànzài bā diǎn bàn.",
+     "vi": "Bây giờ là 8 giờ rưỡi."
+    },
+    {
+     "zh": "你什么时候有时间？",
+     "tokens": [
+      "你",
+      "什么",
+      "时候",
+      "有",
+      "时间"
+     ],
+     "pinyin": "Nǐ shénme shíhou yǒu shíjiān?",
+     "vi": "Khi nào bạn có thời gian?"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "date": "2027-02-22",
+   "type": "lesson",
+   "title": "Các buổi trong ngày",
+   "grammar": "Thời gian đứng trước động từ",
+   "explain": "Từ chỉ thời gian đứng ngay sau hoặc ngay trước chủ ngữ, không đặt ở cuối câu.",
+   "words": [
+    {
+     "zh": "早上",
+     "pinyin": "zǎoshang",
+     "vi": "buổi sáng sớm"
+    },
+    {
+     "zh": "上午",
+     "pinyin": "shàngwǔ",
+     "vi": "buổi sáng"
+    },
+    {
+     "zh": "中午",
+     "pinyin": "zhōngwǔ",
+     "vi": "buổi trưa"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ",
+     "vi": "buổi chiều"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang",
+     "vi": "buổi tối"
+    },
+    {
+     "zh": "白天",
+     "pinyin": "báitiān",
+     "vi": "ban ngày"
+    },
+    {
+     "zh": "早",
+     "pinyin": "zǎo",
+     "vi": "sớm"
+    },
+    {
+     "zh": "晚",
+     "pinyin": "wǎn",
+     "vi": "muộn"
+    },
+    {
+     "zh": "今年",
+     "pinyin": "jīnnián",
+     "vi": "năm nay"
+    },
+    {
+     "zh": "明年",
+     "pinyin": "míngnián",
+     "vi": "sang năm"
+    },
+    {
+     "zh": "去年",
+     "pinyin": "qùnián",
+     "vi": "năm ngoái"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我上午在学校。",
+     "tokens": [
+      "我",
+      "上午",
+      "在",
+      "学校"
+     ],
+     "pinyin": "Wǒ shàngwǔ zài xuéxiào.",
+     "vi": "Buổi sáng tôi ở trường."
+    },
+    {
+     "zh": "我晚上在家。",
+     "tokens": [
+      "我",
+      "晚上",
+      "在",
+      "家"
+     ],
+     "pinyin": "Wǒ wǎnshang zài jiā.",
+     "vi": "Buổi tối tôi ở nhà."
+    },
+    {
+     "zh": "老师，早上好！",
+     "tokens": [
+      "老师",
+      "早上",
+      "好"
+     ],
+     "pinyin": "Lǎoshī, zǎoshang hǎo!",
+     "vi": "Chào buổi sáng thầy/cô!"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "date": "2027-02-24",
+   "type": "lesson",
+   "title": "Một ngày của tôi",
+   "grammar": "Thời gian + 在 + nơi chốn + động từ",
+   "explain": "Thứ tự câu: ai, khi nào, ở đâu, làm gì. Nơi chốn đứng trước động từ.",
+   "words": [
+    {
+     "zh": "起床",
+     "pinyin": "qǐchuáng",
+     "vi": "thức dậy"
+    },
+    {
+     "zh": "睡觉",
+     "pinyin": "shuìjiào",
+     "vi": "đi ngủ"
+    },
+    {
+     "zh": "睡",
+     "pinyin": "shuì",
+     "vi": "ngủ"
+    },
+    {
+     "zh": "休息",
+     "pinyin": "xiūxi",
+     "vi": "nghỉ ngơi"
+    },
+    {
+     "zh": "做",
+     "pinyin": "zuò",
+     "vi": "làm"
+    },
+    {
+     "zh": "上班",
+     "pinyin": "shàngbān",
+     "vi": "đi làm"
+    },
+    {
+     "zh": "下班",
+     "pinyin": "xiàbān",
+     "vi": "tan làm"
+    },
+    {
+     "zh": "工作",
+     "pinyin": "gōngzuò",
+     "vi": "làm việc, công việc"
+    },
+    {
+     "zh": "天",
+     "pinyin": "tiān",
+     "vi": "ngày, trời"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我早上六点起床。",
+     "tokens": [
+      "我",
+      "早上",
+      "六",
+      "点",
+      "起床"
+     ],
+     "pinyin": "Wǒ zǎoshang liù diǎn qǐchuáng.",
+     "vi": "Tôi dậy lúc 6 giờ sáng."
+    },
+    {
+     "zh": "我晚上十点睡觉。",
+     "tokens": [
+      "我",
+      "晚上",
+      "十",
+      "点",
+      "睡觉"
+     ],
+     "pinyin": "Wǒ wǎnshang shí diǎn shuìjiào.",
+     "vi": "Tôi đi ngủ lúc 10 giờ tối."
+    },
+    {
+     "zh": "她在学校工作。",
+     "tokens": [
+      "她",
+      "在",
+      "学校",
+      "工作"
+     ],
+     "pinyin": "Tā zài xuéxiào gōngzuò.",
+     "vi": "Cô ấy làm việc ở trường."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "date": "2027-02-26",
+   "type": "lesson",
+   "title": "Học tập",
+   "grammar": "Câu hỏi dạng A 不 A",
+   "explain": "Lặp động từ với 不 ở giữa để hỏi có hay không. Đã dùng dạng này thì không thêm 吗.",
+   "words": [
+    {
+     "zh": "学",
+     "pinyin": "xué",
+     "vi": "học"
+    },
+    {
+     "zh": "学习",
+     "pinyin": "xuéxí",
+     "vi": "học tập"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè",
+     "vi": "vào học, lên lớp"
+    },
+    {
+     "zh": "下课",
+     "pinyin": "xiàkè",
+     "vi": "tan học"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè",
+     "vi": "bài học, tiết học"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě",
+     "vi": "viết"
+    },
+    {
+     "zh": "读",
+     "pinyin": "dú",
+     "vi": "đọc"
+    },
+    {
+     "zh": "读书",
+     "pinyin": "dúshū",
+     "vi": "đọc sách, đi học"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn",
+     "vi": "nhìn, xem"
+    },
+    {
+     "zh": "听",
+     "pinyin": "tīng",
+     "vi": "nghe"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你学不学汉语？",
+     "tokens": [
+      "你",
+      "学",
+      "不",
+      "学",
+      "汉语"
+     ],
+     "pinyin": "Nǐ xué bu xué Hànyǔ?",
+     "vi": "Bạn có học tiếng Hán không?"
+    },
+    {
+     "zh": "我在家看书。",
+     "tokens": [
+      "我",
+      "在",
+      "家",
+      "看",
+      "书"
+     ],
+     "pinyin": "Wǒ zài jiā kàn shū.",
+     "vi": "Tôi đọc sách ở nhà."
+    },
+    {
+     "zh": "我们上午八点上课。",
+     "tokens": [
+      "我们",
+      "上午",
+      "八",
+      "点",
+      "上课"
+     ],
+     "pinyin": "Wǒmen shàngwǔ bā diǎn shàngkè.",
+     "vi": "Chúng tôi vào học lúc 8 giờ sáng."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "date": "2027-03-03",
+   "type": "lesson",
+   "title": "Ăn cơm",
+   "grammar": "Động từ + tân ngữ",
+   "explain": "Thứ tự giống tiếng Việt: ai, làm, cái gì.",
+   "words": [
+    {
+     "zh": "吃",
+     "pinyin": "chī",
+     "vi": "ăn"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn",
+     "vi": "cơm, bữa ăn"
+    },
+    {
+     "zh": "早饭",
+     "pinyin": "zǎofàn",
+     "vi": "bữa sáng"
+    },
+    {
+     "zh": "午饭",
+     "pinyin": "wǔfàn",
+     "vi": "bữa trưa"
+    },
+    {
+     "zh": "晚饭",
+     "pinyin": "wǎnfàn",
+     "vi": "bữa tối"
+    },
+    {
+     "zh": "做饭",
+     "pinyin": "zuòfàn",
+     "vi": "nấu cơm"
+    },
+    {
+     "zh": "米饭",
+     "pinyin": "mǐfàn",
+     "vi": "cơm"
+    },
+    {
+     "zh": "面条儿",
+     "pinyin": "miàntiáor",
+     "vi": "mì sợi"
+    },
+    {
+     "zh": "面包",
+     "pinyin": "miànbāo",
+     "vi": "bánh mì"
+    },
+    {
+     "zh": "包子",
+     "pinyin": "bāozi",
+     "vi": "bánh bao"
+    },
+    {
+     "zh": "饺子",
+     "pinyin": "jiǎozi",
+     "vi": "sủi cảo"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "你吃米饭吗？",
+     "tokens": [
+      "你",
+      "吃",
+      "米饭",
+      "吗"
+     ],
+     "pinyin": "Nǐ chī mǐfàn ma?",
+     "vi": "Bạn ăn cơm không?"
+    },
+    {
+     "zh": "妈妈在家做饭。",
+     "tokens": [
+      "妈妈",
+      "在",
+      "家",
+      "做饭"
+     ],
+     "pinyin": "Māma zài jiā zuòfàn.",
+     "vi": "Mẹ nấu cơm ở nhà."
+    },
+    {
+     "zh": "你早饭吃什么？",
+     "tokens": [
+      "你",
+      "早饭",
+      "吃",
+      "什么"
+     ],
+     "pinyin": "Nǐ zǎofàn chī shénme?",
+     "vi": "Bữa sáng bạn ăn gì?"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "date": "2027-03-05",
+   "type": "lesson",
+   "title": "Đồ uống và hoa quả",
+   "grammar": "想, 要, 不要",
+   "explain": "想 + động từ là muốn làm gì. 要 + danh từ là muốn lấy, cần thứ gì.",
+   "words": [
+    {
+     "zh": "喝",
+     "pinyin": "hē",
+     "vi": "uống"
+    },
+    {
+     "zh": "水",
+     "pinyin": "shuǐ",
+     "vi": "nước"
+    },
+    {
+     "zh": "茶",
+     "pinyin": "chá",
+     "vi": "trà"
+    },
+    {
+     "zh": "牛奶",
+     "pinyin": "niúnǎi",
+     "vi": "sữa bò"
+    },
+    {
+     "zh": "水果",
+     "pinyin": "shuǐguǒ",
+     "vi": "hoa quả"
+    },
+    {
+     "zh": "苹果",
+     "pinyin": "píngguǒ",
+     "vi": "táo"
+    },
+    {
+     "zh": "鸡蛋",
+     "pinyin": "jīdàn",
+     "vi": "trứng gà"
+    },
+    {
+     "zh": "菜",
+     "pinyin": "cài",
+     "vi": "món ăn, rau"
+    },
+    {
+     "zh": "好吃",
+     "pinyin": "hǎochī",
+     "vi": "ngon"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng",
+     "vi": "muốn, nhớ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào",
+     "vi": "muốn, cần"
+    },
+    {
+     "zh": "不要",
+     "pinyin": "búyào",
+     "vi": "không cần, đừng"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我想喝茶。",
+     "tokens": [
+      "我",
+      "想",
+      "喝",
+      "茶"
+     ],
+     "pinyin": "Wǒ xiǎng hē chá.",
+     "vi": "Tôi muốn uống trà."
+    },
+    {
+     "zh": "你要水吗？",
+     "tokens": [
+      "你",
+      "要",
+      "水",
+      "吗"
+     ],
+     "pinyin": "Nǐ yào shuǐ ma?",
+     "vi": "Bạn cần nước không?"
+    },
+    {
+     "zh": "他不喝牛奶。",
+     "tokens": [
+      "他",
+      "不",
+      "喝",
+      "牛奶"
+     ],
+     "pinyin": "Tā bù hē niúnǎi.",
+     "vi": "Anh ấy không uống sữa."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "date": "2027-03-08",
+   "type": "lesson",
+   "title": "Mua sắm",
+   "grammar": "Hỏi giá với 多少钱; 块 và 元",
+   "explain": "块 dùng khi nói, 元 dùng khi viết.",
+   "words": [
+    {
+     "zh": "买",
+     "pinyin": "mǎi",
+     "vi": "mua"
+    },
+    {
+     "zh": "卖",
+     "pinyin": "mài",
+     "vi": "bán"
+    },
+    {
+     "zh": "东西",
+     "pinyin": "dōngxi",
+     "vi": "đồ, thứ"
+    },
+    {
+     "zh": "钱",
+     "pinyin": "qián",
+     "vi": "tiền"
+    },
+    {
+     "zh": "块",
+     "pinyin": "kuài",
+     "vi": "đồng (khẩu ngữ)"
+    },
+    {
+     "zh": "元",
+     "pinyin": "yuán",
+     "vi": "đồng (văn viết)"
+    },
+    {
+     "zh": "贵",
+     "pinyin": "guì",
+     "vi": "đắt"
+    },
+    {
+     "zh": "便宜",
+     "pinyin": "piányi",
+     "vi": "rẻ"
+    },
+    {
+     "zh": "商店",
+     "pinyin": "shāngdiàn",
+     "vi": "cửa hàng"
+    },
+    {
+     "zh": "超市",
+     "pinyin": "chāoshì",
+     "vi": "siêu thị"
+    },
+    {
+     "zh": "店",
+     "pinyin": "diàn",
+     "vi": "tiệm"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "苹果多少钱？",
+     "tokens": [
+      "苹果",
+      "多少",
+      "钱"
+     ],
+     "pinyin": "Píngguǒ duōshao qián?",
+     "vi": "Táo bao nhiêu tiền?"
+    },
+    {
+     "zh": "我想买水果。",
+     "tokens": [
+      "我",
+      "想",
+      "买",
+      "水果"
+     ],
+     "pinyin": "Wǒ xiǎng mǎi shuǐguǒ.",
+     "vi": "Tôi muốn mua hoa quả."
+    },
+    {
+     "zh": "这个杯子三十块钱。",
+     "tokens": [
+      "这个",
+      "杯子",
+      "三",
+      "十",
+      "块",
+      "钱"
+     ],
+     "pinyin": "Zhège bēizi sān shí kuài qián.",
+     "vi": "Cái cốc này 30 đồng."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "date": "2027-03-10",
+   "type": "lesson",
+   "title": "Quần áo",
+   "grammar": "很 + tính từ; 太……了",
+   "explain": "Tính từ làm vị ngữ thường cần 很 phía trước, không dùng 是. 太……了 nghĩa là \"quá\".",
+   "words": [
+    {
+     "zh": "衣服",
+     "pinyin": "yīfu",
+     "vi": "quần áo"
+    },
+    {
+     "zh": "件",
+     "pinyin": "jiàn",
+     "vi": "chiếc (lượng từ cho áo)"
+    },
+    {
+     "zh": "穿",
+     "pinyin": "chuān",
+     "vi": "mặc"
+    },
+    {
+     "zh": "新",
+     "pinyin": "xīn",
+     "vi": "mới"
+    },
+    {
+     "zh": "好看",
+     "pinyin": "hǎokàn",
+     "vi": "đẹp, hay"
+    },
+    {
+     "zh": "漂亮",
+     "pinyin": "piàoliang",
+     "vi": "xinh đẹp"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài",
+     "vi": "quá"
+    },
+    {
+     "zh": "真",
+     "pinyin": "zhēn",
+     "vi": "thật là"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn",
+     "vi": "rất"
+    },
+    {
+     "zh": "非常",
+     "pinyin": "fēicháng",
+     "vi": "vô cùng"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "这件衣服太贵了！",
+     "tokens": [
+      "这",
+      "件",
+      "衣服",
+      "太",
+      "贵",
+      "了"
+     ],
+     "pinyin": "Zhè jiàn yīfu tài guì le!",
+     "vi": "Bộ quần áo này đắt quá!"
+    },
+    {
+     "zh": "她的衣服很漂亮。",
+     "tokens": [
+      "她",
+      "的",
+      "衣服",
+      "很",
+      "漂亮"
+     ],
+     "pinyin": "Tā de yīfu hěn piàoliang.",
+     "vi": "Quần áo của cô ấy rất đẹp."
+    },
+    {
+     "zh": "这本书非常好看。",
+     "tokens": [
+      "这",
+      "本",
+      "书",
+      "非常",
+      "好看"
+     ],
+     "pinyin": "Zhè běn shū fēicháng hǎokàn.",
+     "vi": "Quyển sách này vô cùng hay."
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "date": "2027-03-12",
+   "type": "lesson",
+   "title": "Biết và có thể",
+   "grammar": "会, 能, 可以; động từ + 一下",
+   "explain": "会 là biết nhờ học. 能 là có khả năng. 可以 là được phép. 一下 làm câu nhẹ nhàng hơn.",
+   "words": [
+    {
+     "zh": "会",
+     "pinyin": "huì",
+     "vi": "biết (làm gì)"
+    },
+    {
+     "zh": "能",
+     "pinyin": "néng",
+     "vi": "có thể"
+    },
+    {
+     "zh": "可以",
+     "pinyin": "kěyǐ",
+     "vi": "được phép, có thể"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō",
+     "vi": "nói"
+    },
+    {
+     "zh": "说话",
+     "pinyin": "shuōhuà",
+     "vi": "nói chuyện"
+    },
+    {
+     "zh": "唱",
+     "pinyin": "chàng",
+     "vi": "hát"
+    },
+    {
+     "zh": "歌",
+     "pinyin": "gē",
+     "vi": "bài hát"
+    },
+    {
+     "zh": "好听",
+     "pinyin": "hǎotīng",
+     "vi": "hay (nghe)"
+    },
+    {
+     "zh": "一下",
+     "pinyin": "yíxià",
+     "vi": "một chút, thử"
+    },
+    {
+     "zh": "一点儿",
+     "pinyin": "yìdiǎnr",
+     "vi": "một ít"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我会说一点儿汉语。",
+     "tokens": [
+      "我",
+      "会",
+      "说",
+      "一点儿",
+      "汉语"
+     ],
+     "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+     "vi": "Tôi biết nói một ít tiếng Hán."
+    },
+    {
+     "zh": "我可以看一下吗？",
+     "tokens": [
+      "我",
+      "可以",
+      "看",
+      "一下",
+      "吗"
+     ],
+     "pinyin": "Wǒ kěyǐ kàn yíxià ma?",
+     "vi": "Tôi xem một chút được không?"
+    },
+    {
+     "zh": "他唱歌很好听。",
+     "tokens": [
+      "他",
+      "唱",
+      "歌",
+      "很",
+      "好听"
+     ],
+     "pinyin": "Tā chàng gē hěn hǎotīng.",
+     "vi": "Anh ấy hát rất hay."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "date": "2027-03-17",
+   "type": "lesson",
+   "title": "Đi lại",
+   "grammar": "坐 + phương tiện + 去",
+   "explain": "Phương tiện đứng trước 去 hoặc 来: 坐火车去. 来 là hướng về phía người nói, 去 là rời đi.",
+   "words": [
+    {
+     "zh": "去",
+     "pinyin": "qù",
+     "vi": "đi"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái",
+     "vi": "đến"
+    },
+    {
+     "zh": "回",
+     "pinyin": "huí",
+     "vi": "về"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào",
+     "vi": "đến, tới"
+    },
+    {
+     "zh": "坐",
+     "pinyin": "zuò",
+     "vi": "ngồi, đi (xe)"
+    },
+    {
+     "zh": "车",
+     "pinyin": "chē",
+     "vi": "xe"
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi",
+     "vi": "mở, lái"
+    },
+    {
+     "zh": "开车",
+     "pinyin": "kāichē",
+     "vi": "lái xe"
+    },
+    {
+     "zh": "出租车",
+     "pinyin": "chūzūchē",
+     "vi": "taxi"
+    },
+    {
+     "zh": "火车",
+     "pinyin": "huǒchē",
+     "vi": "tàu hỏa"
+    },
+    {
+     "zh": "飞机",
+     "pinyin": "fēijī",
+     "vi": "máy bay"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我坐火车去。",
+     "tokens": [
+      "我",
+      "坐",
+      "火车",
+      "去"
+     ],
+     "pinyin": "Wǒ zuò huǒchē qù.",
+     "vi": "Tôi đi bằng tàu hỏa."
+    },
+    {
+     "zh": "你什么时候回家？",
+     "tokens": [
+      "你",
+      "什么",
+      "时候",
+      "回",
+      "家"
+     ],
+     "pinyin": "Nǐ shénme shíhou huí jiā?",
+     "vi": "Khi nào bạn về nhà?"
+    },
+    {
+     "zh": "他明天来我家。",
+     "tokens": [
+      "他",
+      "明天",
+      "来",
+      "我",
+      "家"
+     ],
+     "pinyin": "Tā míngtiān lái wǒ jiā.",
+     "vi": "Ngày mai anh ấy đến nhà tôi."
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "date": "2027-03-19",
+   "type": "lesson",
+   "title": "Đi chơi",
+   "grammar": "去 + nơi chốn + động từ",
+   "explain": "Nói nơi đến trước, việc làm ở đó sau: 去电影院看电影.",
+   "words": [
+    {
+     "zh": "饭店",
+     "pinyin": "fàndiàn",
+     "vi": "nhà hàng, khách sạn"
+    },
+    {
+     "zh": "书店",
+     "pinyin": "shūdiàn",
+     "vi": "hiệu sách"
+    },
+    {
+     "zh": "电影院",
+     "pinyin": "diànyǐngyuàn",
+     "vi": "rạp chiếu phim"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng",
+     "vi": "phim"
+    },
+    {
+     "zh": "电视",
+     "pinyin": "diànshì",
+     "vi": "tivi"
+    },
+    {
+     "zh": "玩",
+     "pinyin": "wán",
+     "vi": "chơi"
+    },
+    {
+     "zh": "好玩儿",
+     "pinyin": "hǎowánr",
+     "vi": "vui, thú vị"
+    },
+    {
+     "zh": "见",
+     "pinyin": "jiàn",
+     "vi": "gặp"
+    },
+    {
+     "zh": "看见",
+     "pinyin": "kànjiàn",
+     "vi": "nhìn thấy"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我去电影院看电影。",
+     "tokens": [
+      "我",
+      "去",
+      "电影院",
+      "看",
+      "电影"
+     ],
+     "pinyin": "Wǒ qù diànyǐngyuàn kàn diànyǐng.",
+     "vi": "Tôi đến rạp xem phim."
+    },
+    {
+     "zh": "孩子们在外边玩。",
+     "tokens": [
+      "孩子",
+      "们",
+      "在",
+      "外边",
+      "玩"
+     ],
+     "pinyin": "Háizi men zài wàibian wán.",
+     "vi": "Bọn trẻ chơi ở bên ngoài."
+    },
+    {
+     "zh": "这个电影很好看。",
+     "tokens": [
+      "这个",
+      "电影",
+      "很",
+      "好看"
+     ],
+     "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+     "vi": "Bộ phim này rất hay."
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "date": "2027-03-22",
+   "type": "lesson",
+   "title": "Gọi điện",
+   "grammar": "给 + người + động từ",
+   "explain": "给 kèm người nhận đứng trước động từ: 给妈妈打电话 là gọi điện cho mẹ.",
+   "words": [
+    {
+     "zh": "公司",
+     "pinyin": "gōngsī",
+     "vi": "công ty"
+    },
+    {
+     "zh": "医生",
+     "pinyin": "yīshēng",
+     "vi": "bác sĩ"
+    },
+    {
+     "zh": "医院",
+     "pinyin": "yīyuàn",
+     "vi": "bệnh viện"
+    },
+    {
+     "zh": "给",
+     "pinyin": "gěi",
+     "vi": "cho"
+    },
+    {
+     "zh": "电话",
+     "pinyin": "diànhuà",
+     "vi": "điện thoại"
+    },
+    {
+     "zh": "打电话",
+     "pinyin": "dǎ diànhuà",
+     "vi": "gọi điện"
+    },
+    {
+     "zh": "喂",
+     "pinyin": "wèi",
+     "vi": "a lô"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo",
+     "vi": "tìm"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù",
+     "vi": "ở, sống"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我给妈妈打电话。",
+     "tokens": [
+      "我",
+      "给",
+      "妈妈",
+      "打电话"
+     ],
+     "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+     "vi": "Tôi gọi điện cho mẹ."
+    },
+    {
+     "zh": "你住在哪儿？",
+     "tokens": [
+      "你",
+      "住",
+      "在",
+      "哪儿"
+     ],
+     "pinyin": "Nǐ zhù zài nǎr?",
+     "vi": "Bạn sống ở đâu?"
+    },
+    {
+     "zh": "他爸爸是医生，在医院工作。",
+     "tokens": [
+      "他",
+      "爸爸",
+      "是",
+      "医生",
+      "在",
+      "医院",
+      "工作"
+     ],
+     "pinyin": "Tā bàba shì yīshēng, zài yīyuàn gōngzuò.",
+     "vi": "Bố anh ấy là bác sĩ, làm việc ở bệnh viện."
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "date": "2027-03-24",
+   "type": "lesson",
+   "title": "Thời tiết",
+   "grammar": "了 cuối câu chỉ thay đổi; 有点儿",
+   "explain": "了 cuối câu báo tình hình mới. 有点儿 + tính từ là \"hơi\", thường mang ý không hài lòng.",
+   "words": [
+    {
+     "zh": "天气",
+     "pinyin": "tiānqì",
+     "vi": "thời tiết"
+    },
+    {
+     "zh": "冷",
+     "pinyin": "lěng",
+     "vi": "lạnh"
+    },
+    {
+     "zh": "热",
+     "pinyin": "rè",
+     "vi": "nóng"
+    },
+    {
+     "zh": "雨",
+     "pinyin": "yǔ",
+     "vi": "mưa"
+    },
+    {
+     "zh": "下雨",
+     "pinyin": "xiàyǔ",
+     "vi": "trời mưa"
+    },
+    {
+     "zh": "雪",
+     "pinyin": "xuě",
+     "vi": "tuyết"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le",
+     "vi": "trợ từ chỉ hoàn thành, thay đổi"
+    },
+    {
+     "zh": "怎么样",
+     "pinyin": "zěnmeyàng",
+     "vi": "như thế nào"
+    },
+    {
+     "zh": "有点儿",
+     "pinyin": "yǒudiǎnr",
+     "vi": "hơi"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "下雨了。",
+     "tokens": [
+      "下雨",
+      "了"
+     ],
+     "pinyin": "Xiàyǔ le.",
+     "vi": "Trời mưa rồi."
+    },
+    {
+     "zh": "今天天气怎么样？",
+     "tokens": [
+      "今天",
+      "天气",
+      "怎么样"
+     ],
+     "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+     "vi": "Thời tiết hôm nay thế nào?"
+    },
+    {
+     "zh": "昨天有点儿冷。",
+     "tokens": [
+      "昨天",
+      "有点儿",
+      "冷"
+     ],
+     "pinyin": "Zuótiān yǒudiǎnr lěng.",
+     "vi": "Hôm qua hơi lạnh."
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "date": "2027-03-26",
+   "type": "lesson",
+   "title": "Sức khỏe",
+   "grammar": "Động từ + 了; phủ định với 没; 吧",
+   "explain": "Việc đã xảy ra dùng 了. Phủ định dùng 没 và bỏ 了. 吧 cuối câu để đề nghị.",
+   "words": [
+    {
+     "zh": "病",
+     "pinyin": "bìng",
+     "vi": "bệnh, ốm"
+    },
+    {
+     "zh": "生病",
+     "pinyin": "shēngbìng",
+     "vi": "bị ốm"
+    },
+    {
+     "zh": "看病",
+     "pinyin": "kànbìng",
+     "vi": "khám bệnh"
+    },
+    {
+     "zh": "忙",
+     "pinyin": "máng",
+     "vi": "bận"
+    },
+    {
+     "zh": "没事",
+     "pinyin": "méishì",
+     "vi": "không sao, rảnh"
+    },
+    {
+     "zh": "觉得",
+     "pinyin": "juéde",
+     "vi": "cảm thấy"
+    },
+    {
+     "zh": "再",
+     "pinyin": "zài",
+     "vi": "lại, nữa"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba",
+     "vi": "nhé, đi (đề nghị)"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "我昨天没上班。",
+     "tokens": [
+      "我",
+      "昨天",
+      "没",
+      "上班"
+     ],
+     "pinyin": "Wǒ zuótiān méi shàngbān.",
+     "vi": "Hôm qua tôi không đi làm."
+    },
+    {
+     "zh": "他生病了，在家休息。",
+     "tokens": [
+      "他",
+      "生病",
+      "了",
+      "在",
+      "家",
+      "休息"
+     ],
+     "pinyin": "Tā shēngbìng le, zài jiā xiūxi.",
+     "vi": "Anh ấy ốm rồi, đang nghỉ ở nhà."
+    },
+    {
+     "zh": "我们去看电影吧。",
+     "tokens": [
+      "我们",
+      "去",
+      "看",
+      "电影",
+      "吧"
+     ],
+     "pinyin": "Wǒmen qù kàn diànyǐng ba.",
+     "vi": "Chúng ta đi xem phim đi."
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "date": "2027-03-31",
+   "type": "lesson",
+   "title": "Đang làm gì",
+   "grammar": "在/正在……呢",
+   "explain": "正在 hoặc 在 đứng trước động từ để nói việc đang diễn ra. Có thể thêm 呢 ở cuối.",
+   "words": [
+    {
+     "zh": "正在",
+     "pinyin": "zhèngzài",
+     "vi": "đang"
+    },
+    {
+     "zh": "喜欢",
+     "pinyin": "xǐhuan",
+     "vi": "thích"
+    },
+    {
+     "zh": "爱",
+     "pinyin": "ài",
+     "vi": "yêu"
+    },
+    {
+     "zh": "听见",
+     "pinyin": "tīngjiàn",
+     "vi": "nghe thấy"
+    },
+    {
+     "zh": "还",
+     "pinyin": "hái",
+     "vi": "vẫn, còn"
+    },
+    {
+     "zh": "大家",
+     "pinyin": "dàjiā",
+     "vi": "mọi người"
+    },
+    {
+     "zh": "问",
+     "pinyin": "wèn",
+     "vi": "hỏi"
+    },
+    {
+     "zh": "问题",
+     "pinyin": "wèntí",
+     "vi": "câu hỏi, vấn đề"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "他正在睡觉呢。",
+     "tokens": [
+      "他",
+      "正在",
+      "睡觉",
+      "呢"
+     ],
+     "pinyin": "Tā zhèngzài shuìjiào ne.",
+     "vi": "Anh ấy đang ngủ."
+    },
+    {
+     "zh": "我喜欢听歌。",
+     "tokens": [
+      "我",
+      "喜欢",
+      "听",
+      "歌"
+     ],
+     "pinyin": "Wǒ xǐhuan tīng gē.",
+     "vi": "Tôi thích nghe nhạc."
+    },
+    {
+     "zh": "我可以问一个问题吗？",
+     "tokens": [
+      "我",
+      "可以",
+      "问",
+      "一",
+      "个",
+      "问题",
+      "吗"
+     ],
+     "pinyin": "Wǒ kěyǐ wèn yí gè wèntí ma?",
+     "vi": "Tôi hỏi một câu được không?"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "date": "2027-04-02",
+   "type": "lesson",
+   "title": "Làm thế nào",
+   "grammar": "怎么 + động từ; 请",
+   "explain": "怎么 + động từ hỏi cách làm. 请 đứng đầu câu để mời hoặc nhờ lịch sự.",
+   "words": [
+    {
+     "zh": "怎么",
+     "pinyin": "zěnme",
+     "vi": "thế nào, làm sao"
+    },
+    {
+     "zh": "知道",
+     "pinyin": "zhīdào",
+     "vi": "biết"
+    },
+    {
+     "zh": "事",
+     "pinyin": "shì",
+     "vi": "việc"
+    },
+    {
+     "zh": "请",
+     "pinyin": "qǐng",
+     "vi": "mời, xin"
+    },
+    {
+     "zh": "对",
+     "pinyin": "duì",
+     "vi": "đúng"
+    },
+    {
+     "zh": "少",
+     "pinyin": "shǎo",
+     "vi": "ít"
+    },
+    {
+     "zh": "有的",
+     "pinyin": "yǒude",
+     "vi": "có (người, cái)"
+    },
+    {
+     "zh": "有些",
+     "pinyin": "yǒuxiē",
+     "vi": "một số"
+    },
+    {
+     "zh": "一些",
+     "pinyin": "yìxiē",
+     "vi": "một vài"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "这个字怎么读？",
+     "tokens": [
+      "这个",
+      "字",
+      "怎么",
+      "读"
+     ],
+     "pinyin": "Zhège zì zěnme dú?",
+     "vi": "Chữ này đọc thế nào?"
+    },
+    {
+     "zh": "请坐。",
+     "tokens": [
+      "请",
+      "坐"
+     ],
+     "pinyin": "Qǐng zuò.",
+     "vi": "Mời ngồi."
+    },
+    {
+     "zh": "你知道他住在哪儿吗？",
+     "tokens": [
+      "你",
+      "知道",
+      "他",
+      "住",
+      "在",
+      "哪儿",
+      "吗"
+     ],
+     "pinyin": "Nǐ zhīdào tā zhù zài nǎr ma?",
+     "vi": "Bạn có biết anh ấy sống ở đâu không?"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "date": "2027-04-05",
+   "type": "lesson",
+   "title": "Cho và tặng",
+   "grammar": "Câu hai tân ngữ với 给; ôn ngữ pháp",
+   "explain": "给 + người + vật. Thứ tự giống tiếng Việt: cho ai cái gì.",
+   "words": [
+    {
+     "zh": "它",
+     "pinyin": "tā",
+     "vi": "nó (đồ vật, con vật)"
+    },
+    {
+     "zh": "它们",
+     "pinyin": "tāmen",
+     "vi": "chúng nó"
+    }
+   ],
+   "sentences": [
+    {
+     "zh": "老师给我一本书。",
+     "tokens": [
+      "老师",
+      "给",
+      "我",
+      "一",
+      "本",
+      "书"
+     ],
+     "pinyin": "Lǎoshī gěi wǒ yì běn shū.",
+     "vi": "Thầy giáo cho tôi một quyển sách."
+    },
+    {
+     "zh": "它是一只小猫。",
+     "tokens": [
+      "它",
+      "是",
+      "一",
+      "只",
+      "小",
+      "猫"
+     ],
+     "pinyin": "Tā shì yì zhī xiǎo māo.",
+     "vi": "Nó là một con mèo nhỏ."
+    },
+    {
+     "zh": "我昨天买了两件衣服。",
+     "tokens": [
+      "我",
+      "昨天",
+      "买",
+      "了",
+      "两",
+      "件",
+      "衣服"
+     ],
+     "pinyin": "Wǒ zuótiān mǎi le liǎng jiàn yīfu.",
+     "vi": "Hôm qua tôi mua hai bộ quần áo."
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "date": "2027-04-07",
+   "type": "mock",
+   "title": "Đề luyện 1 và chữa câu sai",
+   "durationMinutes": 35,
+   "words": [],
+   "sentences": []
+  },
+  {
+   "id": 35,
+   "date": "2027-04-09",
+   "type": "mock",
+   "title": "Đề luyện 2 và chữa câu sai",
+   "durationMinutes": 35,
+   "words": [],
+   "sentences": []
+  }
+ ],
+ "tests": [
+  {
+   "id": 1,
+   "date": "2027-01-08",
+   "type": "pinyin",
+   "lessons": [
+    1,
+    5
+   ],
+   "listenTones": 20,
+   "readPinyin": 20,
+   "passEach": 14
+  },
+  {
+   "id": 2,
+   "date": "2027-01-22",
+   "type": "unit",
+   "lessons": [
+    6,
+    10
+   ],
+   "words": 20,
+   "sentences": 5,
+   "oldWords": 5,
+   "passWords": 16,
+   "passSentences": 4,
+   "speaking": "Giới thiệu bản thân trong 30 giây"
+  },
+  {
+   "id": 3,
+   "date": "2027-02-15",
+   "type": "unit",
+   "lessons": [
+    11,
+    15
+   ],
+   "words": 20,
+   "sentences": 5,
+   "oldWords": 5,
+   "passWords": 16,
+   "passSentences": 4,
+   "speaking": "Tả đồ vật trong phòng của bạn"
+  },
+  {
+   "id": 4,
+   "date": "2027-03-01",
+   "type": "unit",
+   "lessons": [
+    16,
+    20
+   ],
+   "words": 20,
+   "sentences": 5,
+   "oldWords": 5,
+   "passWords": 16,
+   "passSentences": 4,
+   "speaking": "Kể một ngày của bạn"
+  },
+  {
+   "id": 5,
+   "date": "2027-03-15",
+   "type": "unit",
+   "lessons": [
+    21,
+    25
+   ],
+   "words": 20,
+   "sentences": 5,
+   "oldWords": 5,
+   "passWords": 16,
+   "passSentences": 4,
+   "speaking": "Đóng vai đi mua hàng, hỏi giá và trả giá"
+  },
+  {
+   "id": 6,
+   "date": "2027-03-29",
+   "type": "unit",
+   "lessons": [
+    26,
+    30
+   ],
+   "words": 20,
+   "sentences": 5,
+   "oldWords": 5,
+   "passWords": 16,
+   "passSentences": 4,
+   "speaking": "Kể những việc bạn đã làm hôm qua"
+  },
+  {
+   "id": 7,
+   "date": "2027-04-12",
+   "type": "final",
+   "lessons": [
+    1,
+    33
+   ],
+   "listening": 20,
+   "reading": 20,
+   "durationMinutes": 35,
+   "maxScore": 200,
+   "passScore": 160,
+   "speaking": "Giới thiệu bản thân và gia đình trong 1 phút"
+  }
+ ]
+}
