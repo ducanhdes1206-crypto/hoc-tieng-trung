@@ -6,7 +6,8 @@ export const KEY = 'hoc-tieng-trung';
 export function emptyState() {
   return {
     version: DATA_VERSION,
-    settings: { fontSize: 'medium', showPinyin: true, course: null, studyDays: null },
+    rev: 0, // số lần đã lưu, để biết bản nào mới hơn
+    settings: { fontSize: 'medium', showPinyin: true, course: null, studyDays: null, voice: null },
     progress: {}, // { "hsk1.json": { "lesson-1": { result: "passed" } } }
     dates: {}, // các ngày đã dời: { "hsk1.json": { "lesson-2": "2027-01-01" } }
     sessions: {}, // buổi đang học dở: { "hsk1.json": buổi học }
@@ -76,6 +77,20 @@ export function loadState(storage) {
   }
 }
 
+/**
+ * Chọn giữa bản chính `loaded` (từ loadState) và bản thứ hai `copy` (chuỗi JSON hoặc null).
+ * Dùng bản thứ hai khi nó mới hơn, hoặc khi bản chính không đọc được. Trả về { state, problem }.
+ */
+export function newest(loaded, copy) {
+  if (!copy) return loaded;
+  try {
+    const state = readState(JSON.parse(copy));
+    return loaded.problem === 'unreadable' || state.rev > loaded.state.rev ? { state, problem: null } : loaded;
+  } catch {
+    return loaded;
+  }
+}
+
 /** Trả về true nếu lưu được. */
 export function saveState(storage, state) {
   try {
@@ -84,4 +99,30 @@ export function saveState(storage, state) {
   } catch {
     return false;
   }
+}
+
+/**
+ * Lưu mà không ghi đè tiến độ mới hơn. Điện thoại có thể đánh thức một trang cũ đã ngủ lâu;
+ * nếu trong lúc đó nơi khác đã lưu thì trang cũ phải tải lại, không được lưu bản của nó.
+ */
+export function createSaver(storage) {
+  const read = () => {
+    try { return storage.getItem(KEY); } catch { return null; }
+  };
+  let known = read();
+  const isStale = () => {
+    const current = read();
+    return current !== null && current !== known;
+  };
+  return {
+    isStale,
+    /** Trả về "saved" | "blocked" | "stale". */
+    save(state) {
+      if (isStale()) return 'stale';
+      state.rev += 1;
+      if (!saveState(storage, state)) return 'blocked';
+      known = read();
+      return 'saved';
+    },
+  };
 }

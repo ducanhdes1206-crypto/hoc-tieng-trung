@@ -13,9 +13,10 @@ import {
   STATUS, buildPlan, calendarOf, catchUp, isExam, localISO, needsReview, reschedule, respread, scheduleReview, withStatus,
 } from './schedule.js';
 import { createReview, createSession, resume, summarize } from './session.js';
-import { canHear, stopSpeaking, voiceReady } from './speech.js';
+import { canHear, chooseVoice, stopSpeaking, voiceReady } from './speech.js';
 import { isInstalled, setupOffline } from './offline.js';
-import { KEY, emptyState, loadState, saveState } from './store.js';
+import { looksPrivate, readMirror, writeMirror } from './mirror.js';
+import { KEY, createSaver, emptyState, loadState, newest } from './store.js';
 import { scenery } from './scenery.js';
 import { sessionView } from './session-view.js';
 import * as views from './views.js';
@@ -50,7 +51,9 @@ const storage = {
   setItem: (key, value) => window.localStorage.setItem(key, value),
 };
 
-const { state, problem } = loadState(storage);
+const copy = await readMirror();
+const saver = createSaver(storage);
+const { state, problem } = newest(loadState(storage), copy);
 let courses = [];
 const offlineReady = setupOffline();
 
@@ -61,12 +64,16 @@ function showNotice(text) {
 const CANNOT_SAVE = 'Trình duyệt không cho lưu tiến độ. Bạn vẫn xem được bài, nhưng đóng trang là mất. Hãy tắt chế độ ẩn danh hoặc dùng trình duyệt khác.';
 
 function save() {
-  if (!saveState(storage, state)) showNotice(CANNOT_SAVE);
+  const outcome = saver.save(state);
+  if (outcome === 'stale') location.reload();
+  else writeMirror(state);
+  if (outcome === 'blocked') showNotice(CANNOT_SAVE);
 }
 
 function applySettings() {
   document.documentElement.dataset.fontSize = state.settings.fontSize;
   document.documentElement.dataset.pinyin = state.settings.showPinyin ? 'show' : 'hide';
+  chooseVoice(state.settings.voice);
 }
 
 function updateSettings(change) {
@@ -115,7 +122,7 @@ function setStudyDays(studyDays) {
 
 /** Thay toàn bộ dữ liệu đang dùng, rồi về mục Hôm nay. */
 function replaceState(next) {
-  Object.assign(state, next);
+  Object.assign(state, next, { rev: Math.max(state.rev, next.rev) });
   courses.forEach((active) => updateCards(active));
   save();
   applySettings();
@@ -123,7 +130,7 @@ function replaceState(next) {
 }
 
 function clearProgress() {
-  Object.assign(state, emptyState(), { settings: state.settings });
+  Object.assign(state, emptyState(), { settings: state.settings, rev: state.rev });
   if (state.settings.studyDays) respreadAll();
   replaceState(state);
 }
@@ -339,12 +346,24 @@ window.addEventListener('storage', (event) => {
 // Để trang mở qua đêm thì khi quay lại vẫn hiện đúng ngày.
 let shownDay = localISO(new Date());
 document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && saver.isStale()) {
+    location.reload();
+    return;
+  }
   const day = localISO(new Date());
   if (!document.hidden && day !== shownDay) {
     shownDay = day;
     render({ moveFocus: false });
   }
 });
+
+// Quay lại bằng nút Lùi thì trình duyệt có thể hiện nguyên trang cũ.
+window.addEventListener('pageshow', (event) => {
+  if (event.persisted && saver.isStale()) location.reload();
+});
+
+// Xin trình duyệt đừng tự dọn tiến độ khi máy đầy.
+navigator.storage?.persist?.().catch(() => {});
 
 applySettings();
 render({ moveFocus: false });
@@ -353,6 +372,10 @@ if (problem === 'unreadable') {
 } else {
   save(); // thử lưu ngay để báo sớm nếu trình duyệt chặn
 }
+
+looksPrivate().then((yes) => {
+  if (yes) showNotice('Có vẻ bạn đang mở thẻ Riêng tư. Đóng thẻ là mất tiến độ. Hãy mở trang này ở thẻ Safari thường, hoặc từ biểu tượng trên màn hình chính.');
+});
 
 try {
   courses = await loadCourses();

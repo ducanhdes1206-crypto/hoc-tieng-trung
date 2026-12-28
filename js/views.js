@@ -8,6 +8,7 @@ import { reviewedOn } from './review.js';
 import { scenery, skyColor } from './scenery.js';
 import { sessionSummary } from './session-view.js';
 import { h, mixed, hanziCells, icon } from './dom.js';
+import { voiceSection } from './voice-settings.js';
 import { attemptList } from './exam-result.js';
 import { PASS_RULE, officialNote } from './exam-view.js';
 import { examSpec } from './exam.js';
@@ -240,6 +241,12 @@ export function todayView(ctx) {
       h('strong', {}, formatDate(task.next.date)),
       h('span', {}, task.next.isReview ? `Buổi ôn: ${itemTitle(task.next)}` : `${itemName(task.next)}: ${itemTitle(task.next)}`)));
   }
+  const isNew = !started && !ctx.history.length && !ctx.exams.length && !ctx.session && !ctx.exam;
+  if (isNew) {
+    parts.push(h('p', { class: 'note' }, h('b', {}, 'Bạn đã học rồi mà vẫn thấy bài 1? '),
+      'Safari, biểu tượng trên màn hình chính và máy tính lưu tiến độ riêng, không tự chuyển cho nhau. Hãy mở lại đúng nơi bạn đã học, hoặc ',
+      h('a', { href: '#/cai-dat' }, 'khôi phục từ file sao lưu'), '.'));
+  }
   parts.push(stats(ctx));
   if (focus) parts.push(weekStrip(ctx, task.item ? ctx.today : focus.date));
   if (focus?.data.words?.length) {
@@ -412,8 +419,9 @@ export function settingsView(ctx) {
       settings.showPinyin ? 'show' : 'hide',
       (v) => updateSettings({ showPinyin: v === 'show' })),
     studyDaysSection(ctx),
-    dataSection(ctx),
+    voiceSection(settings, updateSettings, sample?.zh),
     voiceHelp(),
+    dataSection(ctx),
     installSection(ctx),
   ].filter(Boolean);
 }

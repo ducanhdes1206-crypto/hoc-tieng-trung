@@ -119,6 +119,6 @@ export function dataSection({ state, today, replaceState, clearProgress }) {
   }, icon('cross'), 'Xóa tiến độ');
 
   return h('section', { class: 'data-section' }, h('h2', {}, 'Dữ liệu học của bạn'),
-    h('p', { class: 'lead' }, 'Tiến độ chỉ nằm trong máy này. Nên sao lưu mỗi tháng một lần, hoặc trước khi đổi máy.'),
+    h('p', { class: 'lead' }, `Trang tự lưu sau mỗi câu bạn làm, không cần sao lưu sau từng buổi. Đang lưu ${lessonsDone(state)} buổi trong máy này. Chỉ cần sao lưu ra file khi muốn chuyển sang máy khác.`),
     h('div', { class: 'button-row' }, backup, restore, input), confirmArea, message, remove);
 }
