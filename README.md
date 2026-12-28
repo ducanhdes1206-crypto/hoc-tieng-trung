@@ -18,9 +18,9 @@ Trang không chấm phát âm. Phần nói do bạn tự nghe lại và tự đ�
 
 ## Giữ tiến độ
 
-Tiến độ chỉ nằm trong trình duyệt của máy đang dùng. Xóa dữ liệu trình duyệt là mất.
+Trang tự lưu sau mỗi câu, và giữ thêm một bản thứ hai để tự lấy lại nếu bản chính mất. Tiến độ chỉ nằm trong trình duyệt của máy đang dùng: xóa dữ liệu trình duyệt hoặc học trong thẻ Riêng tư là mất cả hai bản.
 
-Vào **Cài đặt**, bấm **Sao lưu ra file** mỗi tháng một lần. Khi đổi máy, bấm **Khôi phục từ file**.
+Vào **Cài đặt**, bấm **Sao lưu ra file** khi muốn đổi máy. Trên máy mới, bấm **Khôi phục từ file**.
 
 ## Không nghe được tiếng
 

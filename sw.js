@@ -2,7 +2,7 @@
 // Có mạng thì luôn lấy bản mới nhất; mất mạng hoặc mạng quá chậm thì dùng bản đã lưu.
 
 const PREFIX = 'hoc-tieng-trung-'; // các trang khác trên cùng địa chỉ github.io có kho riêng
-const APP_CACHE = `${PREFIX}app-v4`;
+const APP_CACHE = `${PREFIX}app-v5`;
 const FONT_CACHE = `${PREFIX}font-v1`;
 const SLOW_NETWORK_MS = 3000;
 
@@ -26,6 +26,7 @@ const FILES = [
   'js/exam-result.js',
   'js/exam-view.js',
   'js/listen.js',
+  'js/mirror.js',
   'js/offline.js',
   'js/questions.js',
   'js/quiz.js',
@@ -40,6 +41,7 @@ const FILES = [
   'js/speech.js',
   'js/store.js',
   'js/views.js',
+  'js/voice-settings.js',
   'data/index.json',
 ];
 
